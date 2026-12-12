@@ -2,7 +2,7 @@
 
 **Start building an agency that depends less on the founder.**
 
-ManagedCoder helps agency owners become AI-first operators through practical education and reusable operating systems. These 42 free skills are a starting point: learn one workflow, use it on real work, and keep the rules and company context your team can reuse.
+ManagedCoder helps agency owners become AI-first operators through practical education and reusable operating systems. These 44 free skills are a starting point: learn one workflow, use it on real work, and keep the rules and company context your team can reuse.
 
 Your durable asset is **Company Knowledge + Operating Logic + Structured Data + Skills**. Keep it usable across AI models. Begin with pasted information, then add an Agency Second Brain, connections and recurring automation when the workflow earns your trust.
 
@@ -39,7 +39,7 @@ That is the difference between asking AI to write and giving AI a reusable way t
 
 ## Choose based on the problem
 
-You do not need all 42 skills.
+You do not need all 44 skills.
 
 | What is happening in your agency? | Start with |
 |---|---|
@@ -62,6 +62,8 @@ You do not need all 42 skills.
 | You cannot tell whether the team is truly overloaded | **22 Capacity & Overload Review** |
 | A client keeps asking for small extras | **20 Scope Creep Watchdog** |
 | You need an honest R/Y/G project review | **21 Project Risk Review** |
+| AI coding starts before the scope and reviewer are clear | [AI Project Kickoff & Acceptance Gate](04-delivery-operations/43-ai-project-kickoff-gate.md) |
+| An AI coding job claims completion but needs evidence-based review | [AI Code Review Gate for Client Delivery](04-delivery-operations/44-ai-code-review-gate.md) |
 | A project is busy but margin keeps disappearing | **23 Project Margin Leakage Review** |
 | Deals are sitting without clear next steps | **13 Deal Pipeline Review** |
 | You need to follow up with warm contacts | **15 Warm Lead Outreach** |
@@ -102,7 +104,7 @@ Current skills: `02 Proposal / SOW Draft`, `09 Meeting-to-CRM Log`, `13 Deal Pip
 
 Turn commitments into owned work, protect scope, and make delivery problems visible early.
 
-Current skills: `03 Meeting Notes to Tasks`, `20 Scope Creep Watchdog`, `21 Project Risk Review`.
+Current skills: `03 Meeting Notes to Tasks`, `20 Scope Creep Watchdog`, `21 Project Risk Review`, `43 AI Project Kickoff & Acceptance Gate`, `44 AI Code Review Gate for Client Delivery`.
 
 ### 05 Team & Leadership
 

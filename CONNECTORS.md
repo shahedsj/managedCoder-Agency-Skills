@@ -17,6 +17,8 @@ So `~~CRM` means *your* CRM — HubSpot, Pipedrive, GoHighLevel, Close, Salesfor
 | `~~chat` | Team messaging | Slack, Microsoft Teams, Discord |
 | `~~meeting notes` | Call recordings and transcripts | Zoom, Google Meet, Fireflies, Otter, Gong |
 | `~~docs` | Where documents live | Notion, Google Drive, Confluence, Dropbox |
+| `~~code repository` | Authorized branches, pull requests, diffs and change history | GitHub, GitLab, Bitbucket |
+| `~~test results` | Revision-linked test and CI evidence | CI logs, test reports, verification notes |
 
 ## How to connect a tool
 

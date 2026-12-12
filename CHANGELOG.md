@@ -1,5 +1,11 @@
 # Change log
 
+## December 12, 2026: AI delivery gates
+
+Added [AI Project Kickoff & Acceptance Gate](04-delivery-operations/43-ai-project-kickoff-gate.md) and [AI Code Review Gate for Client Delivery](04-delivery-operations/44-ai-code-review-gate.md), bringing the standalone catalog to 44 workflows. The kickoff skill prevents coding before approved scope, observable acceptance criteria, ownership, safe boundaries, risk controls, and plan approval are confirmed. The review skill requires revision-matched diffs and test evidence, flags scope and risk issues, and recommends a human-reviewed decision.
+
+Both work with pasted information and optional authorized connections. Added [fictional regression scenarios](tests/ai-delivery-gates-evals.json) to specify expected behavior; scenarios are not evidence of cross-model or live operational reliability. No plugin-package expansion or deployment is included in this repository change.
+
 ## November 21, 2026: ADHD Focus Menu
 
 Added [ADHD Focus Menu](01-owner-command/42-adhd-focus.md) as standalone skill 42 in Owner Command & Direction. It preserves seven selectable workflows: task paralysis shatterer, dopamine menu, body doubling, context switching, interest-based quest, time-blindness audit, and externalizing open loops. It opens the menu before selecting a tool and uses small steps and one input at a time. The name is a memorable label for work structure, not a diagnosis or treatment.

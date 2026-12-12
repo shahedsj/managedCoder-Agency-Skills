@@ -1,4 +1,4 @@
-# All 42 Agency Skills
+# All 44 Agency Skills
 
 These skills support ManagedCoder's goal: help agency owners become AI-first operators and reduce founder dependency through shared knowledge and repeatable operating systems.
 
@@ -6,7 +6,7 @@ Pick the recurring problem you want to solve. Open its skill, provide the reques
 
 [Start here](START-HERE.md) · [Latest updates](CHANGELOG.md)
 
-The plugin release candidate contains a separate subset: six operating skills plus context setup. This catalog lists the 42 standalone reference workflows.
+The plugin release candidate contains a separate subset: six operating skills plus context setup. This catalog lists the 44 standalone reference workflows.
 
 ## Owner Command & Direction
 
@@ -50,6 +50,8 @@ The plugin release candidate contains a separate subset: six operating skills pl
 | 03 | [Meeting Processor](04-delivery-operations/03-meeting-notes-to-tasks.md) |
 | 20 | [Scope Creep Watchdog](04-delivery-operations/20-scope-creep-watchdog.md) |
 | 21 | [Project Risk Review](04-delivery-operations/21-project-risk-review.md) |
+| 43 | [AI Project Kickoff & Acceptance Gate](04-delivery-operations/43-ai-project-kickoff-gate.md) |
+| 44 | [AI Code Review Gate for Client Delivery](04-delivery-operations/44-ai-code-review-gate.md) |
 
 ## Team & Leadership
 
